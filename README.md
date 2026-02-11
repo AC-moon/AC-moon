@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hello
+I have experience in python, java, c++, and rust
+what does "populated with content" mean? I don't really have anything to link
+I'm doing this for an assignment if that isn't clear
 
 <!--
 **AC-moon/AC-moon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
